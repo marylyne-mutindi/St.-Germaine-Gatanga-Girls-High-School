@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Germaine Gatanga Girls High School</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary-maroon: #7a2323;
+            --primary-blue: #1e3a8a;
+            --accent-gold: #c9a94b;
+            --neutral-white: #fff;
+            --neutral-black: #222;
+        }
+        body {
+            background: var(--neutral-white);
+            color: var(--neutral-black);
+        }
+        header, .navbar, .bg-blue-900, .footer {
+            background: var(--primary-maroon) !important;
+            color: var(--neutral-white) !important;
+        }
+        .btn, .bg-blue-600, .bg-blue-700 {
+            background: var(--primary-blue) !important;
+            color: var(--neutral-white) !important;
+        }
+        .text-blue-900, .text-blue-800, .text-blue-600 {
+            color: var(--primary-blue) !important;
+        }
+        .text-yellow-500, .text-yellow-700 {
+            color: var(--accent-gold) !important;
+        }
+        .border-blue-200 {
+            border-color: var(--primary-blue) !important;
+        }
+        .border-yellow-200 {
+            border-color: var(--accent-gold) !important;
+        }
+        .rounded-2xl, .rounded-lg, .rounded-full {
+            border-radius: 1rem !important;
+        }
+        .drop-shadow-lg {
+            filter: drop-shadow(0 4px 12px var(--primary-maroon));
+        }
+        .shadow-2xl {
+            box-shadow: 0 8px 32px 0 var(--primary-maroon), 0 1.5px 8px 0 var(--primary-blue);
+        }
+        .accent {
+            color: var(--accent-gold);
+        }
+        /* Update links and buttons for accent color */
+        a:hover, .btn:hover {
+            color: var(--accent-gold) !important;
+        }
+
+        /* Responsive improvements for all screens (mobile/tablet/desktop) */
+        /* Example changes below. Apply these patterns throughout your file for full responsiveness. */
+        /* Header: Add mobile nav toggle */
+        #main-header {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+        #main-header .flex {
+            justify-content: space-between;
+            align-items: center;
+        }
+        #main-header img {
+            width: 3rem;
+            height: 3rem;
+        }
+        #main-header button {
+            font-size: 1.5rem;
+        }
+        #main-navigation {
+            display: none;
+        }
+        @media (min-width: 768px) {
+            #main-navigation {
+                display: block;
+            }
+            #mobile-nav-toggle {
+                display: none;
+            }
+        }
+
+        /* Responsive grid example for sections */
+        .responsive-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Responsive testimonials carousel */
+        #testimonial-carousel {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        #testimonial-carousel .flex {
+            width: 100%;
+        }
+        @media (min-width: 768px) {
+            #testimonial-carousel .flex {
+                width: 300%;
+            }
+        }
+
+        /* Responsive footer */
+        footer {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+        footer .flex {
+            flex-direction: column;
+            align-items: center;
+        }
+        @media (min-width: 768px) {
+            footer .flex {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        /* Responsive images */
+        .responsive-img {
+            width: 100%;
+            height: auto;
+            border-radius: 0.5rem;
+        }
+
+        /* Responsive buttons */
+        .responsive-btn {
+            width: 100%;
+            padding: 0.5rem 1rem;
+            font-size: 1rem;
+            border-radius: 0.375rem;
+        }
+
+        /* Responsive text */
+        .responsive-title {
+            font-size: 1.5rem;
+        }
+        .responsive-paragraph {
+            font-size: 1rem;
+        }
+
+        /* Responsive padding/margin */
+        .responsive-section {
+            padding-left: 0.5rem;
+            padding-right: 0.5rem;
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        /* Responsive gallery grid */
+        #gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Responsive contact section */
+        #contact {
+            padding-left: 0.5rem;
+            padding-right: 0.5rem;
+        }
+
+        /* Responsive admissions section */
+        #admissions {
+            padding-left: 0.5rem;
+            padding-right: 0.5rem;
+        }
+        @media (min-width: 768px) {
+            #admissions .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Skip to Main Content Link (Accessibility) -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-blue-600 focus:text-white focus:p-3 focus:rounded-md">Skip to main content</a>
+
+    <!-- Header Section -->
+    <!-- Improved mobile navigation: overlays content, visible on toggle, styled for mobile -->
+<header id="main-header" class="bg-gradient-to-r from-blue-900 via-blue-700 to-blue-500 shadow-xl py-2 px-2 md:px-6 flex flex-row items-center justify-between sticky top-0 z-50">
+    <div class="flex items-center space-x-4">
+        <img src="images/logo.jpg" alt="St. Germaine Logo" class="rounded-full shadow-lg w-12 h-12 object-cover mr-2 md:mr-4">
+        <span class="font-bold text-lg md:text-2xl text-white">St. Germaine</span>
+    </div>
+    <button id="mobile-nav-toggle" class="md:hidden text-white text-2xl focus:outline-none">
+        <i class="fas fa-bars"></i>
+    </button>
+    <nav id="main-navigation" class="hidden md:block fixed top-0 left-0 w-full h-full bg-[var(--primary-maroon)] bg-opacity-95 z-50 md:static md:w-auto md:bg-transparent md:h-auto">
+        <ul class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-2 text-lg font-semibold items-center justify-center h-full md:h-auto pt-24 md:pt-0">
+            <li><a href="#home" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">Home</a></li>
+            <li><a href="#glance" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">At a Glance</a></li>
+            <li><a href="#about" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">About Us</a></li>
+            <li><a href="#academics" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">Academics</a></li>
+            <li><a href="#faculty" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">Faculty</a></li>
+            <li><a href="#events" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">Events</a></li>
+            <li><a href="#gallery" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">Gallery</a></li>
+            <li><a href="#contact" class="main-nav-link block text-white hover:text-yellow-300 transition px-3 py-2 rounded-md">Contact</a></li>
+            <li>
+                <a href="#contact" class="ml-2 bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold px-5 py-2 rounded-full shadow-lg transition">Contact Us</a>
+            </li>
+        </ul>
+        <!-- Close button for mobile nav -->
+        <button id="mobile-nav-close" class="md:hidden absolute top-4 right-6 text-white text-3xl focus:outline-none">
+            <i class="fas fa-times"></i>
+        </button>
+    </nav>
+</header>
+<script>
+    // Mobile nav toggle
+    const nav = document.getElementById('main-navigation');
+    const openBtn = document.getElementById('mobile-nav-toggle');
+    const closeBtn = document.getElementById('mobile-nav-close');
+
+    openBtn.onclick = function() {
+        nav.classList.remove('hidden');
+        nav.classList.add('block');
+        document.body.style.overflow = 'hidden';
+    };
+    closeBtn.onclick = function() {
+        nav.classList.remove('block');
+        nav.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+    };
+</script>
+
+    <main id="main-content">
+        <!-- Hero Section with Carousel -->
+    <section id="home" class="relative bg-gradient-to-r from-blue-700 to-blue-900 text-white py-20 md:py-32 overflow-hidden border-none m-4 shadow-xl">
+            <div id="hero-banner-bg" class="absolute inset-0 bg-cover bg-center" style="background-image: url('images/IMG_0193.JPG');">
+                <div class="absolute inset-0 bg-black opacity-60"></div>
+            </div>
+            <!-- This is the div containing the "Nurturing Future Leaders" text -->
+            <div class="relative z-10 container mx-auto px-6 text-center p-8 shadow-lg">
+                <h2 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4 animate-fade-in-down">Empowering Future Leaders</h2>
+                <p class="text-lg md:text-2xl mb-8 max-w-2xl mx-auto animate-fade-in-up">Academic excellence, character, and opportunity for every girl.</p>
+                <a href="#admissions" class="bg-yellow-400 text-blue-900 hover:bg-yellow-500 font-bold py-4 px-10 rounded-full shadow-lg transition transform hover:scale-105 animate-bounce flex items-center justify-center mx-auto w-fit text-xl">
+                    <i class="fas fa-user-plus mr-2"></i> Apply Now
+                </a>
+            </div>
+        </section>
+
+        <!-- Dynamic Announcements Section -->
+        <section class="container mx-auto px-6 py-12 bg-gradient-to-r from-yellow-100 via-blue-50 to-yellow-50 shadow-2xl my-10">
+            <h3 class="text-3xl font-extrabold text-center text-blue-800 mb-10 tracking-wide">Latest Announcements & News</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 animate-fade-in">
+                    <i class="fas fa-calendar-check text-yellow-500 text-4xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">Enrollment Open</h4>
+                    <p class="text-gray-700">Apply by <span class="font-semibold text-yellow-700">8/1/2025</span> for the new academic year!</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 animate-fade-in">
+                    <i class="fas fa-trophy text-yellow-500 text-4xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">KCSE Results</h4>
+                    <p class="text-gray-700">Congratulations to our Form 4 class for outstanding results in 2024!</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 animate-fade-in">
+                    <i class="fas fa-school text-yellow-500 text-4xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">Term Opening</h4>
+                    <p class="text-gray-700">Third term opens <span class="font-semibold text-yellow-700">27/8/2025</span> at the school grounds.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 animate-fade-in">
+                    <i class="fas fa-users text-yellow-500 text-4xl mb-4"></i>
+                    <h4 class="font-bold text-lg mb-2 text-blue-700">Parents' Day</h4>
+                    <p class="text-gray-700">Join us for Parents' Day on <span class="font-semibold text-yellow-700">24/10/2025</span>. All parents are welcome!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section: School at a Glance -->
+        <section id="glance" class="container mx-auto px-6 py-16 shadow-2xl my-10 relative overflow-hidden" style="background-image: url('images/IMG_0156.JPG'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-white bg-opacity-80 backdrop-blur-md"></div>
+            <h2 class="text-4xl font-extrabold text-center text-blue-900 mb-12 tracking-wide relative z-10 drop-shadow-lg">St. Germaine at a Glance</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 text-center relative z-10">
+                <div class="bg-gradient-to-br from-blue-100 via-white to-blue-50 p-8 rounded-2xl shadow-2xl flex flex-col items-center hover:scale-105 transition-transform duration-300 animate-fade-in border border-blue-200">
+                    <i class="fas fa-users text-blue-600 text-6xl mb-4"></i>
+                    <h3 class="text-4xl font-extrabold text-blue-800 count-up" data-target="1400">0</h3>
+                    <p class="text-gray-700 text-lg mt-2">Current Students</p>
+                </div>
+                <div class="bg-gradient-to-br from-yellow-100 via-white to-yellow-50 p-8 rounded-2xl shadow-2xl flex flex-col items-center hover:scale-105 transition-transform duration-300 animate-fade-in border border-yellow-200">
+                    <i class="fas fa-graduation-cap text-yellow-500 text-6xl mb-4"></i>
+                    <h3 class="text-4xl font-extrabold text-yellow-700 count-up" data-target="65">0</h3>
+                    <p class="text-gray-700 text-lg mt-2">Professional Teachers</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-100 via-white to-green-50 p-8 rounded-2xl shadow-2xl flex flex-col items-center hover:scale-105 transition-transform duration-300 animate-fade-in border border-green-200">
+                    <i class="fas fa-book text-green-500 text-6xl mb-4"></i>
+                    <h3 class="text-4xl font-extrabold text-green-700 count-up" data-target="35">0</h3>
+                    <p class="text-gray-700 text-lg mt-2">Academic Programs</p>
+                </div>
+                <div class="bg-gradient-to-br from-pink-100 via-white to-pink-50 p-8 rounded-2xl shadow-2xl flex flex-col items-center hover:scale-105 transition-transform duration-300 animate-fade-in border border-pink-200">
+                    <i class="fas fa-trophy text-pink-500 text-6xl mb-4"></i>
+                    <h3 class="text-4xl font-extrabold text-pink-700 count-up" data-target="30">0</h3>
+                    <p class="text-gray-700 text-lg mt-2">Clubs & Activities</p>
+                </div>
+            </div>
+            <script>
+            // Animated counter for At a Glance section
+            function animateCounters() {
+                document.querySelectorAll('#glance .count-up').forEach(function(el) {
+                    var target = +el.getAttribute('data-target');
+                    var count = 0;
+                    var increment = Math.ceil(target / 60);
+                    var interval = setInterval(function() {
+                        count += increment;
+                        if (count >= target) {
+                            el.textContent = target + '+';
+                            clearInterval(interval);
+                        } else {
+                            el.textContent = count;
+                        }
+                    }, 20);
+                });
+            }
+            document.querySelector('a[href="#glance"]').addEventListener('click', function() {
+                setTimeout(animateCounters, 400);
+            });
+            </script>
+        </section>
+
+        <!-- About Us Section with Read More/Show Less -->
+        <section id="about" class="container mx-auto px-6 py-16 bg-white rounded-xl shadow-lg my-8 animate-on-scroll relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--primary-maroon)] via-[var(--primary-blue)] to-[var(--neutral-white)] opacity-10 pointer-events-none"></div>
+            <h2 class="text-4xl font-extrabold text-center mb-10 tracking-wide text-[var(--primary-maroon)] drop-shadow-lg">About St. Germaine</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center items-center relative z-10">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.13.18_962b9b05.jpg" alt="Group of St. Germaine Students" class="rounded-xl shadow-2xl w-full max-w-md border-4 border-[var(--primary-maroon)] animate-on-scroll scale-in">
+                </div>
+                <div class="text-lg leading-relaxed relative z-10">
+                    <div id="about-content" class="read-more-content">
+                        <p class="mb-4 font-semibold text-[var(--primary-blue)]">St. Germaine Gatanga Girls High School is a leading girls' boarding secondary school nestled in the serene environment of Gatanga, Murang'a County. Since its inception, the school has been a beacon of academic excellence and holistic development for young women in Kenya.</p>
+                        <p class="mb-4 text-[var(--primary-maroon)]">Our mission is to provide an enriching educational experience that fosters critical thinking, creativity, and leadership skills. We aim to equip our students with the necessary tools to excel in their academic pursuits and become responsible, virtuous citizens who contribute positively to society.</p>
+                        <p class="mb-4 font-semibold text-[var(--primary-blue)]">We pride ourselves on our disciplined environment, strong moral foundation, and commitment to nurturing individual talents. Our dedicated staff ensures a supportive and challenging atmosphere where every girl can discover her full potential. We believe in a holistic approach to education, which includes not only rigorous academic programs but also robust co-curricular activities and comprehensive guidance and counseling services.</p>
+                        <p class="mb-4 text-[var(--primary-maroon)]">Our facilities are continuously updated to provide a conducive learning environment, including modern classrooms, well-equipped laboratories for sciences and computer studies, and a vast library stocked with diverse educational resources. The school compound offers ample space for sports and recreational activities, encouraging students to maintain a healthy and balanced lifestyle. Our alumni have gone on to achieve great success in various fields, a testament to the strong foundation they receive here at St. Germaine.</p>
+                    </div>
+                    <button id="read-more-btn" class="read-more-button bg-[var(--primary-blue)] text-white font-bold py-2 px-6 rounded-full shadow-lg hover:bg-[var(--primary-maroon)] transition duration-300">Read More <i class="fas fa-chevron-down"></i></button>
+                </div>
+            </div>
+            <div class="mt-12 text-center animate-on-scroll">
+                <h3 class="text-2xl font-extrabold text-[var(--primary-blue)] mb-6 drop-shadow">Our Vision & Mission</h3>
+                <div class="flex flex-col md:flex-row justify-center items-stretch gap-6 max-w-2xl mx-auto">
+                    <div class="flex-1 bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-6 py-4 flex flex-col justify-center items-start text-left transition hover:shadow-xl animate-on-scroll">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-eye text-[var(--primary-maroon)] text-2xl mr-2"></i>
+                            <h4 class="text-lg font-bold text-[var(--primary-maroon)]">Vision</h4>
+                        </div>
+                        <p class="text-gray-700 font-medium">To be an institution that inspires greatness in students.</p>
+                    </div>
+                    <div class="flex-1 bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-6 py-4 flex flex-col justify-center items-start text-left transition hover:shadow-xl animate-on-scroll">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-bullseye text-[var(--primary-blue)] text-2xl mr-2"></i>
+                            <h4 class="text-lg font-bold text-[var(--primary-blue)]">Mission</h4>
+                        </div>
+                        <p class="text-gray-700 font-medium">To provide holistic quality education through the spirit of determination, self discipline and team work in order to produce a globally competitive individual.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academics Section -->
+        <section id="academics" class="container mx-auto px-6 py-16 bg-white rounded-xl shadow-lg my-8 animate-on-scroll relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--primary-maroon)] via-[var(--primary-blue)] to-[var(--neutral-white)] opacity-10 pointer-events-none"></div>
+            <h2 class="text-4xl font-extrabold text-center text-[var(--primary-maroon)] mb-10 drop-shadow-lg">Our Academic Programs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-6 py-8 flex flex-col items-start text-left transition hover:shadow-xl animate-on-scroll">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-book-open text-[var(--primary-blue)] text-3xl mr-2"></i>
+                        <h3 class="text-xl font-bold text-[var(--primary-blue)]">Comprehensive Curriculum</h3>
+                    </div>
+                    <p class="text-gray-700">We rigorously follow the Kenya Certificate of Secondary Education (KCSE) curriculum, preparing our students thoroughly for national examinations and future academic pursuits.</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-6 py-8 flex flex-col items-start text-left transition hover:shadow-xl animate-on-scroll">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-chalkboard-teacher text-[var(--primary-maroon)] text-3xl mr-2"></i>
+                        <h3 class="text-xl font-bold text-[var(--primary-maroon)]">Dedicated Faculty</h3>
+                    </div>
+                    <p class="text-gray-700">Our highly qualified and passionate teaching staff employs modern pedagogical methods to ensure effective learning and student engagement across all subjects.</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--accent-gold)] rounded-lg shadow-md px-6 py-8 flex flex-col items-start text-left transition hover:shadow-xl animate-on-scroll">
+                    <div class="flex items-center mb-2">
+                        <i class="fas fa-flask text-[var(--accent-gold)] text-3xl mr-2"></i>
+                        <h3 class="text-xl font-bold text-[var(--accent-gold)]">State-of-the-Art Facilities</h3>
+                    </div>
+                    <p class="text-gray-700">Students benefit from well-equipped science laboratories, a modern computer lab, and a spacious library with diverse learning resources.</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center animate-on-scroll">
+                <h3 class="text-2xl font-extrabold text-[var(--primary-blue)] mb-6 drop-shadow">Beyond the Classroom</h3>
+                <div class="flex flex-col md:flex-row justify-center items-stretch gap-6 max-w-2xl mx-auto">
+                    <div class="flex-1 bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-6 py-4 flex flex-col justify-center items-start text-left transition hover:shadow-xl animate-on-scroll">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-palette text-[var(--primary-blue)] text-2xl mr-2"></i>
+                            <h4 class="text-lg font-bold text-[var(--primary-blue)]">Co-curricular Activities</h4>
+                        </div>
+                        <p class="text-gray-700 font-medium">We offer a wide range of clubs and societies, including debate, drama, music, scouting, and various sports, to foster holistic development.</p>
+                    </div>
+                    <div class="flex-1 bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-6 py-4 flex flex-col justify-center items-start text-left transition hover:shadow-xl animate-on-scroll">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-heart text-[var(--primary-maroon)] text-2xl mr-2"></i>
+                            <h4 class="text-lg font-bold text-[var(--primary-maroon)]">Guidance & Counseling</h4>
+                        </div>
+                        <p class="text-gray-700 font-medium">Our dedicated counselors provide personal and academic guidance, supporting students' emotional well-being and career planning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section: Faculty & Staff Directory -->
+        <section id="faculty" class="container mx-auto px-6 py-16 bg-white rounded-xl shadow-lg my-8 animate-on-scroll relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--primary-maroon)] via-[var(--primary-blue)] to-[var(--neutral-white)] opacity-10 pointer-events-none"></div>
+            <h2 class="text-4xl font-extrabold text-center text-[var(--primary-maroon)] mb-10 drop-shadow-lg">Meet Our Dedicated Faculty & Staff</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Consistent Card Design for All Staff -->
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-06-29 at 12.33.15_df0a057c.jpg" alt="Mrs Grace Ndungu" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Mrs. Grace Ndungu</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">Principal</p>
+                    <p class="text-gray-700">CRE, History</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0824 - Copy.JPG" alt="Ms. Kamande" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mrs. Beatrice Kamande</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">Deputy Principal Administration</p>
+                    <p class="text-gray-700">Geography, CRE</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--accent-gold)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/ IMG_0074 (2).JPG" alt="Mr. Ndiritu" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--accent-gold)] mb-1">Mr. Samwel Ndiritu</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">Dean of Studies</p>
+                    <p class="text-gray-700">Business Studies, Mathematics</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0079.JPG" alt="Mr. Habil" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mr. Habil Otieno</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">CU Patron</p>
+                    <p class="text-gray-700">Biology, Agriculture</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0205.JPG" alt="Mr. Kamotho" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Mr Sospeter Kamotho</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">HOD Mathematics</p>
+                    <p class="text-gray-700">Mathematics, Geography</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0822.JPG" alt="Mrs. Nganga" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Ms. Elizabeth Ng'ang'a</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">Boarding Mistress</p>
+                    <p class="text-gray-700">English, Literature</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0206.JPG" alt="Ms. Tabitha" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Ms. Tabitha Maina</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">HOS Kiswahili</p>
+                    <p class="text-gray-700">Kiswahili, CRE</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0133.JPG" alt="Mr. Edwin" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mr. Edwin</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">Clubs Patron</p>
+                    <p class="text-gray-700">Kiswahili, History</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-08-13 at 12.35.26_bd830a50 c.jpg" alt="Mr Kariuki" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Mr. Samwel Kariuki</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">HOD Languages</p>
+                    <p class="text-gray-700">Kiswahili, History</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-08-13 at 11.33.14_8dc7e18e c.jpg" alt="Mrs Mwaura" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Ms. Beatrice Mwaura</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">HOD Humanities</p>
+                    <p class="text-gray-700">Kiswahili, CRE</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-08-13 at 11.02.48_b3e738b2 c.jpg" alt="Ms Faith" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Ms. Faith Paul</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">Netball Matron</p>
+                    <p class="text-gray-700">Biology, Agriculture</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-08-13 at 16.59.12_80fe8bd9 C.jpg" alt="Mr. Nganga" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mr. Samwel Nganga</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">Kiswahili Teacher</p>
+                    <p class="text-gray-700">Kiswahili, CRE</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-08-13 at 11.01.50_78dc70c4 c.jpg" alt="Mr. Mugambi" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Mr. Dennis Mugambi</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">Clubs Patron</p>
+                    <p class="text-gray-700">Geography, History</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/c.jpg" alt="Ms Neema" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Ms. Sharon Neema</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">Games Teacher</p>
+                    <p class="text-gray-700">Kiswahili, CRE</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/Screenshot 2025-08-22 161632.png" alt="Mr. Jesse Mungai" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Mr. Jesse Mungai</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">CRE Teacher</p>
+                    <p class="text-gray-700">History, CRE</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/Screenshot 2025-08-22 161714.png" alt="Mr. Nyaga" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mr. Kelvin Nyaga</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">ST Johns Patron</p>
+                    <p class="text-gray-700">CRE, Kiswahili</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/WhatsApp Image 2025-08-22 16.32.02_9795b838.jpg" alt="Mr. Kimaiyo" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Mr. Moses Kimaiyo</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">HOD Sciences</p>
+                    <p class="text-gray-700">Chemistry, Biology</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0192.JPG" alt="Mr. Erick Mwangi" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mr. Erick Mwangi</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">IT Expert</p>
+                    <p class="text-gray-700">Computer Studies, Kiswahili</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-maroon)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0043.JPG" alt="Mrs. Clidence" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-blue)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-maroon)] mb-1">Ms. Clidence</h3>
+                    <p class="text-[var(--primary-blue)] font-medium mb-1">Computer Teacher</p>
+                    <p class="text-gray-700">Computer Studies, Mathematics</p>
+                </div>
+                <div class="bg-white border-l-8 border-[var(--primary-blue)] rounded-lg shadow-md px-4 py-6 flex flex-col items-center text-center transition hover:shadow-xl hover:scale-105 duration-300">
+                    <img src="./images/IMG_0044.JPG" alt="Mr. Laban" class="rounded-full w-24 h-24 object-cover mb-4 border-4 border-[var(--primary-maroon)]">
+                    <h3 class="text-lg font-bold text-[var(--primary-blue)] mb-1">Mr Laban Koech</h3>
+                    <p class="text-[var(--primary-maroon)] font-medium mb-1">Physics Teacher</p>
+                    <p class="text-gray-700">Mathematics, Physics</p>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <button class="bg-blue-600 text-white hover:bg-blue-700 font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    View All Staff
+                </button>
+            </div>
+        </section>
+
+        <!-- New Section: Events Calendar -->
+        <section id="events" class="container mx-auto px-6 py-16 bg-white rounded-xl shadow-lg my-8 animate-on-scroll"
+            style="background-image: linear-gradient(rgba(208, 163, 163, 0.9), rgba(228, 203, 203, 0.9)), url('WhatsApp Image 2025-06-28 at 22.02.04_532c3dcd.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-10">Upcoming Events & Calendar</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Event Card 1 -->
+                <div class="bg-blue-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-start space-x-4">
+                    <div class="flex-shrink-0 text-center bg-blue-600 text-white rounded-md p-3">
+                        <p class="text-2xl font-bold leading-none">15</p>
+                        <p class="text-sm uppercase">Sep</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Annual Prize Giving Day</h3>
+                        <p class="text-gray-700 text-sm mb-2"><i class="fas fa-map-marker-alt mr-1 text-blue-600"></i> School Main Hall</p>
+                        <p class="text-gray-700 text-sm"><i class="fas fa-clock mr-1 text-blue-600"></i> 9:00 AM - 1:00 PM</p>
+                        <p class="text-gray-600 text-sm mt-2">Celebrating academic and co-curricular achievements of our students.</p>
+                    </div>
+                </div>
+                <!-- Event Card 2 -->
+                <div class="bg-blue-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-start space-x-4">
+                    <div class="flex-shrink-0 text-center bg-green-600 text-white rounded-md p-3">
+                        <p class="text-2xl font-bold leading-none">22</p>
+                        <p class="text-sm uppercase">Sep</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-green-800 mb-2">Grade 10 Admissions Interview</h3>
+                        <p class="text-gray-700 text-sm mb-2"><i class="fas fa-map-marker-alt mr-1 text-green-600"></i> Administration Block</p>
+                        <p class="text-gray-700 text-sm"><i class="fas fa-clock mr-1 text-green-600"></i> 8:30 AM - 4:00 PM</p>
+                        <p class="text-gray-600 text-sm mt-2">Interviews for prospective Form 1 students for the academic year 2026.</p>
+                    </div>
+                </div>
+                <!-- Event Card 3 -->
+                <div class="bg-blue-50 p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 flex items-start space-x-4">
+                    <div class="flex-shrink-0 text-center bg-purple-600 text-white rounded-md p-3">
+                        <p class="text-2xl font-bold leading-none">05</p>
+                        <p class="text-sm uppercase">Oct</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-purple-800 mb-2">Parents-Teachers Meeting</h3>
+                        <p class="text-gray-700 text-sm mb-2"><i class="fas fa-map-marker-alt mr-1 text-purple-600"></i> School Dining Hall</p>
+                        <p class="text-gray-700 text-sm"><i class="fas fa-clock mr-1 text-purple-600"></i> 10:00 AM - 12:00 PM</p>
+                        <p class="text-gray-600 text-sm mt-2">Discussion on student progress and academic performance.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <button class="bg-blue-600 text-white hover:bg-blue-700 font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    View Full Calendar
+                </button>
+            </div>
+        </section>
+
+        <!-- New Section: Latest News & Blog -->
+        <section id="news" class="container mx-auto px-6 py-16 bg-white rounded-xl shadow-lg my-8 animate-on-scroll">
+            <h2 class="text-3xl font-bold text-center text-amber-800 mb-10">Latest News & Blog</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- News Article 1 -->
+                <div class="bg-blue-50 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <img src="./images/IMG_0160~2 (2).JPG" alt="News Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">PEACE CLUB DEBATES COMPETITION</h3>
+                        <div class="news-snippet text-gray-700 text-sm mb-4">
+                            Our annual science fair showcased incredible talent, with students presenting groundbreaking projects in various scientific fields...
+                        </div>
+                        <div class="news-full-content">
+                            <p class="text-gray-700 text-sm">
+                                This year's science fair was a resounding success, bringing together students from all forms to demonstrate their scientific ingenuity. Projects ranged from renewable energy solutions to advanced robotics, highlighting the diverse talents and critical thinking skills fostered at St. Germaine. The judges were particularly impressed by the innovative approaches and thorough research presented by our young scientists. We look forward to seeing how these bright minds will continue to contribute to the world of science and technology.
+                            </p>
+                        </div>
+                        <button class="news-read-more-btn text-blue-600 hover:underline font-medium" data-action="more">
+                            Read More <i class="fas fa-arrow-right text-xs ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- News Article 2 -->
+                <div class="bg-blue-50 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.14.03_56d14d22.jpg" alt="News Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Sports Day 2025: A Resounding Success</h3>
+                        <div class="news-snippet text-gray-700 text-sm mb-4">
+                            Students displayed exceptional sportsmanship and athletic prowess during this year's highly anticipated Sports Day...
+                        </div>
+                        <div class="news-full-content">
+                            <p class="text-gray-700 text-sm">
+                                Sports Day 2025 was a thrilling event filled with competitive spirit and camaraderie. All houses participated enthusiastically in various track and field events, as well as team sports. The highlights included record-breaking performances in sprint races and a fiercely contested tug-of-war. Beyond the competition, the day fostered a strong sense of unity and school spirit, demonstrating the importance of physical well-being and teamwork. Congratulations to all participants and especially to [Winning House Name] for clinching the overall trophy!
+                            </p>
+                        </div>
+                        <button class="news-read-more-btn text-blue-600 hover:underline font-medium" data-action="more">
+                            Read More <i class="fas fa-arrow-right text-xs ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- News Article 3 -->
+                <div class="bg-blue-50 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <img src="./images/new v.JPG" alt="News Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Cultural Day 2025</h3>
+                        <div class="news-snippet text-gray-700 text-sm mb-4">
+                            Our students actively participated in a Cultural Day Event, demonstrating the school's commitment to social responsibility...
+                        </div>
+                        <div class="news-full-content">
+                            <p class="text-gray-700 text-sm">
+                                In line with our values of social responsibility, St. Germaine students recently engaged in a successful community outreach program. They volunteered at a local children's home, assisting with educational activities, renovation work, and distributing donations collected by the school community. This initiative provided invaluable experience for our students, instilling in them the importance of empathy, service, and contributing positively to society. We are incredibly proud of their dedication and compassion.
+                            </p>
+                        </div>
+                        <button class="news-read-more-btn text-blue-600 hover:underline font-medium" data-action="more">
+                            Read More <i class="fas fa-arrow-right text-xs ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                 <!-- News Article 4 - Placeholder -->
+                <div class="bg-blue-50 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <img src="./images/IMG_0101.JPG" alt="News Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Inter-School PeaceClub Debate Championship</h3>
+                        <div class="news-snippet text-gray-700 text-sm mb-4">
+                            Our debate team clinched victory at the regional inter-school debate championship, showcasing their eloquence and critical thinking...
+                        </div>
+                        <div class="news-full-content">
+                            <p class="text-gray-700 text-sm">
+                                The St. Germaine debate team emerged as champions in the highly competitive regional inter-school debate championship. Their compelling arguments, quick wit, and extensive research skills impressed both judges and audience members. This victory is a testament to their hard work, dedication, and the excellent mentorship provided by our faculty. We celebrate their achievement and look forward to their continued success in future competitions.
+                            </p>
+                        </div>
+                        <button class="news-read-more-btn text-blue-600 hover:underline font-medium" data-action="more">
+                            Read More <i class="fas fa-arrow-right text-xs ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- News Article 5 - Placeholder -->
+                <div class="bg-blue-50 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <img src="./images/IMG_0171.JPG" alt="News Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Scouts & St Johns Ambulance Drills</h3>
+                        <div class="news-snippet text-gray-700 text-sm mb-4">
+                            Professionals from various fields shared insights and guidance with our students during the successful annual Careers Day event...
+                        </div>
+                        <div class="news-full-content">
+                            <p class="text-gray-700 text-sm">
+                                Our annual Careers Day provided an invaluable opportunity for students to explore various career paths and gain insights from industry leaders. Professionals from medicine, engineering, law, arts, and business shared their experiences, offered advice, and answered student questions. The event aimed to inspire and guide our students in making informed decisions about their future academic and career pursuits. Feedback from students was overwhelmingly positive, highlighting the impact of direct interaction with seasoned professionals.
+                            </p>
+                        </div>
+                        <button class="news-read-more-btn text-blue-600 hover:underline font-medium" data-action="more">
+                            Read More <i class="fas fa-arrow-right text-xs ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- News Article 6 - Placeholder -->
+                <div class="bg-blue-50 rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <img src="./images/IMG_0021.JPG" alt="News Image" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-blue-800 mb-2">Creative Expressions at Art Exhibition</h3>
+                        <div class="news-snippet text-gray-700 text-sm mb-4">
+                            The annual art exhibition showcased the stunning creativity and artistic talent of St. Germaine students...
+                        </div>
+                        <div class="news-full-content">
+                            <p class="text-gray-700 text-sm">
+                                The school's annual art exhibition was a vibrant display of creativity and imagination. Students presented a wide array of artworks, including paintings, sculptures, and digital art, reflecting diverse themes and techniques. The exhibition provided a platform for our aspiring artists to showcase their talents and receive recognition for their hard work. It was a true celebration of artistic expression and the rich cultural life at St. Germaine.
+                            </p>
+                        </div>
+                        <button class="news-read-more-btn text-blue-600 hover:underline font-medium" data-action="more">
+                            Read More <i class="fas fa-arrow-right text-xs ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <button class="bg-blue-600 text-white hover:bg-blue-700 font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    View All News
+                </button>
+            </div>
+        </section>
+
+        <!-- Redesigned Testimonials Section: visually attractive, modern carousel -->
+<section id="testimonials" class="container mx-auto px-6 py-16 bg-gradient-to-br from-blue-50 via-white to-blue-100 rounded-xl shadow-lg my-8 animate-on-scroll">
+    <h2 class="text-3xl font-bold text-center text-blue-800 mb-10">What Our Community Says</h2>
+    <div class="relative max-w-full md:max-w-3xl mx-auto">
+        <div id="testimonial-carousel" class="overflow-hidden">
+            <div class="flex transition-transform duration-700 w-full md:w-[300%]">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-slide w-full flex-shrink-0 bg-white p-10 rounded-2xl shadow-2xl text-center flex flex-col items-center justify-center border-4 border-blue-100">
+                    <img src="./images/WhatsApp Image 2025-06-29 at 12.33.15_df0a057c.jpg" alt="Student Testimonial" class="w-24 h-24 rounded-full object-cover mb-4 ring-4 ring-blue-300 shadow-lg">
+                    <p class="text-xl italic text-gray-800 mb-6 leading-relaxed">"St. Germaine has truly shaped me into a confident and capable young woman. The support from teachers and the vibrant school community made my learning journey unforgettable."</p>
+                    <span class="block font-bold text-blue-900 text-lg mb-1">Agnes M.</span>
+                    <span class="text-sm text-blue-600">Alumna (Class of 2023)</span>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-slide w-full flex-shrink-0 bg-white p-10 rounded-2xl shadow-2xl text-center flex flex-col items-center justify-center border-4 border-green-100">
+                    <img src="./images/IMG_0011.JPG" alt="Parent Testimonial" class="w-24 h-24 rounded-full object-cover mb-4 ring-4 ring-green-300 shadow-lg">
+                    <p class="text-xl italic text-gray-800 mb-6 leading-relaxed">"As a parent, I am incredibly impressed with the holistic education my daughter receives at St. Germaine. She has blossomed both academically and personally."</p>
+                    <span class="block font-bold text-green-900 text-lg mb-1">Mr. & Mrs. Kamau</span>
+                    <span class="text-sm text-green-600">Parents</span>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-slide w-full flex-shrink-0 bg-white p-10 rounded-2xl shadow-2xl text-center flex flex-col items-center justify-center border-4 border-purple-100">
+                    <img src="./images/IMG_0107.JPG" alt="Teacher Testimonial" class="w-24 h-24 rounded-full object-cover mb-4 ring-4 ring-purple-300 shadow-lg">
+                    <p class="text-xl italic text-gray-800 mb-6 leading-relaxed">"Teaching at St. Germaine is a privilege. The dedication of the students and the supportive environment among staff make it a truly inspiring place to work."</p>
+                    <span class="block font-bold text-purple-900 text-lg mb-1">Mr Titus</span>
+                    <span class="text-sm text-purple-600">Senior Teacher</span>
+                </div>
+            </div>
+        </div>
+        <!-- Carousel Controls -->
+        <button id="testimonial-prev" class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white rounded-full p-3 shadow-lg hover:bg-blue-800 transition"><i class="fas fa-chevron-left"></i></button>
+        <button id="testimonial-next" class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white rounded-full p-3 shadow-lg hover:bg-blue-800 transition"><i class="fas fa-chevron-right"></i></button>
+        <!-- Carousel Indicators -->
+        <div class="flex justify-center mt-8 space-x-3">
+            <span class="testimonial-indicator w-4 h-4 rounded-full bg-blue-300 cursor-pointer border-2 border-white shadow"></span>
+            <span class="testimonial-indicator w-4 h-4 rounded-full bg-blue-300 cursor-pointer border-2 border-white shadow"></span>
+            <span class="testimonial-indicator w-4 h-4 rounded-full bg-blue-300 cursor-pointer border-2 border-white shadow"></span>
+        </div>
+    </div>
+</section>
+<script>
+    // Testimonial Carousel Functionality
+    const carousel = document.querySelector('#testimonial-carousel > div');
+    const slides = document.querySelectorAll('.testimonial-slide');
+    const prevBtn = document.getElementById('testimonial-prev');
+    const nextBtn = document.getElementById('testimonial-next');
+    const indicators = document.querySelectorAll('.testimonial-indicator');
+    let currentSlide = 0;
+
+    function showTestimonialSlide(index) {
+        currentSlide = index;
+        carousel.style.transform = `translateX(-${index * 100}%)`;
+        indicators.forEach((ind, i) => {
+            ind.classList.toggle('bg-blue-800', i === index);
+            ind.classList.toggle('bg-blue-300', i !== index);
+        });
+    }
+
+    prevBtn.addEventListener('click', () => {
+        currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+        showTestimonialSlide(currentSlide);
+    });
+
+    nextBtn.addEventListener('click', () => {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showTestimonialSlide(currentSlide);
+    });
+
+    indicators.forEach((ind, i) => {
+        ind.addEventListener('click', () => showTestimonialSlide(i));
+    });
+
+    // Auto-slide every 7 seconds
+    setInterval(() => {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showTestimonialSlide(currentSlide);
+    }, 7000);
+</script>
+
+        <!-- Admissions Section with Accordion -->
+        <section id="admissions" class="container mx-auto px-2 sm:px-6 py-8 sm:py-16 bg-gradient-to-br from-blue-50 via-yellow-50 to-white rounded-xl shadow-2xl my-8 animate-on-scroll">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
+        <!-- Left Column: Info & Accordion -->
+        <div>
+            <h2 class="text-4xl font-extrabold text-blue-900 mb-6 drop-shadow-lg">Admissions Process</h2>
+            <p class="text-lg leading-relaxed mb-6 text-blue-800 font-medium">St. Germaine Gatanga Girls High School welcomes applications from bright, disciplined, and motivated girls eager to learn and grow in a vibrant academic community.</p>
+            <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+                <h3 class="text-xl font-bold text-blue-700 mb-3">Frequently Asked Questions</h3>
+                <div class="accordion space-y-2">
+                    <!-- Accordion Item 1 -->
+                    <div>
+                        <button class="accordion-button w-full text-left font-semibold text-blue-900 py-2 px-4 rounded-lg bg-blue-50 hover:bg-blue-100 transition flex justify-between items-center">
+                            What are the admission requirements?
+                            <i class="fas fa-chevron-down icon"></i>
+                        </button>
+                        <div class="accordion-content px-4 py-2 text-gray-700 bg-blue-50 rounded-lg" style="display:none;">
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>Fully completed application form</li>
+                                <li>Certified copies of KCPE result slip (or equivalent)</li>
+                                <li>Copy of birth certificate</li>
+                                <li>Two recent passport-sized photographs</li>
+                                <li>Non-refundable application fee</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Accordion Item 2 -->
+                    <div>
+                        <button class="accordion-button w-full text-left font-semibold text-blue-900 py-2 px-4 rounded-lg bg-blue-50 hover:bg-blue-100 transition flex justify-between items-center">
+                            How do I apply?
+                            <i class="fas fa-chevron-down icon"></i>
+                        </button>
+                        <div class="accordion-content px-4 py-2 text-gray-700 bg-blue-50 rounded-lg" style="display:none;">
+                            <p>You can collect the application form from the school office. Once completed, submit it along with all required documents and the application fee by the specified deadline.</p>
+                        </div>
+                    </div>
+                    <!-- Accordion Item 3 -->
+                    <div>
+                        <button class="accordion-button w-full text-left font-semibold text-blue-900 py-2 px-4 rounded-lg bg-blue-50 hover:bg-blue-100 transition flex justify-between items-center">
+                            What is the school fee structure?
+                            <i class="fas fa-chevron-down icon"></i>
+                        </button>
+                        <div class="accordion-content px-4 py-2 text-gray-700 bg-blue-50 rounded-lg" style="display:none;">
+                            <p>The detailed fee structure is available in our admission guide. Please download it for comprehensive information, or contact our admissions office directly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-6 text-lg text-blue-900 font-semibold">For more details, please refer to our comprehensive admission guide.</p>
+            <button class="mt-6 bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105 flex items-center w-fit">
+                <i class="fas fa-download mr-2"></i> Download Admission Guide
+            </button>
+        </div>
+        <!-- Right Column: Image -->
+        <div class="flex justify-center items-center">
+            <div class="relative">
+                <img src="./images/IMG_0193 (2).JPG" alt="Students engaging in a learning activity" class="rounded-2xl shadow-2xl w-full max-w-md border-4 border-yellow-400 animate-on-scroll scale-in">
+                <div class="absolute bottom-4 left-4 bg-blue-900 bg-opacity-80 text-white px-4 py-2 rounded-lg shadow-lg text-lg font-semibold">
+                    Join St. Germaine Today!
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Gallery Section - Categorized with more images -->
+        <section id="gallery" class="container mx-auto px-6 py-16 bg-blue-100 rounded-xl shadow-lg my-8 animate-on-scroll">
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-10">Our School Gallery</h2>
+
+            <div class="mb-10 text-center">
+                <div class="inline-flex rounded-md shadow-sm" role="group">
+                    <button type="button" onclick="filterGallery('all', this)" class="gallery-filter-btn px-4 py-2 text-sm font-medium text-blue-900 bg-white border border-gray-200 rounded-l-lg hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-2 focus:ring-blue-700 focus:text-blue-700 transition duration-300 active-filter">
+                        All
+                    </button>
+                    <button type="button" onclick="filterGallery('academic', this)" class="gallery-filter-btn px-4 py-2 text-sm font-medium text-blue-900 bg-white border-t border-b border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-2 focus:ring-blue-700 focus:text-blue-700 transition duration-300">
+                        Academics
+                    </button>
+                    <button type="button" onclick="filterGallery('student-life', this)" class="gallery-filter-btn px-4 py-2 text-sm font-medium text-blue-900 bg-white border border-gray-200 hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-2 focus:ring-blue-700 focus:text-blue-700 transition duration-300">
+                        Student Life
+                    </button>
+                    <button type="button" onclick="filterGallery('facilities', this)" class="gallery-filter-btn px-4 py-2 text-sm font-medium text-blue-900 bg-white border border-gray-200 rounded-r-lg hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-2 focus:ring-blue-700 focus:text-blue-700 transition duration-300">
+                        Facilities
+                    </button>
+                </div>
+            </div>
+
+            <div id="gallery-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Academic Category -->
+                <div class="gallery-item academic relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0033.JPG" data-caption="Group Study Session">
+                    <img src="./images/IMG_0033.JPG" alt="Students in class/studying" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Group Study Session</p>
+                    </div>
+                </div>
+                <div class="gallery-item academic relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0089~2.JPG" data-caption="Focused Learning">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.13.49_0476c095.jpg" alt="Students reading notes" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Focused Learning</p>
+                    </div>
+                </div>
+                <div class="gallery-item academic relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0009.JPG" data-caption="Break Time Discussions">
+                    <img src="./images/IMG_0010.JPG" alt="Students resting between classes" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Break Time Discussions</p>
+                    </div>
+                </div>
+                <div class="gallery-item academic relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0001 (2).JPG" data-caption="Engaged Students">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.13.19_8b7b69fb.jpg" alt="Students engaged in discussion" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Engaged Students</p>
+                    </div>
+                </div>
+                <!-- More Academic Images -->
+                <!-- Student Life Category -->
+                <div class="gallery-item student-life relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="WhatsApp Image 2025-06-29 at 12.36.55_ebe966d9.jpg" data-caption="USIU VISIT">
+                    <img src="./images/WhatsApp Image 2025-06-29 at 12.36.50_13250022.jpg" alt="Students interacting" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">USIU Trip</p>
+                    </div>
+                </div>
+                <div class="gallery-item student-life relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0123 (2).JPG" data-caption="Joyful Moments">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.13.18_d3f9bd62.jpg" alt="Students smiling and posing" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Joyful Moments</p>
+                    </div>
+                </div>
+                <div class="gallery-item student-life relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0120.JPG" data-caption="Daily Routines">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.14.08_62e83f4a.jpg" alt="Student in school compound" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Football Training</p>
+                    </div>
+                </div>
+                <div class="gallery-item student-life relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0837.JPG" data-caption="Beauty and Diversity">
+                    <img src="./images/IMG_0847 c.JPG" alt="Student with braids" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Beauty and Diversity</p>
+                    </div>
+                </div>
+                <!-- More Student Life Images -->
+                <div class="gallery-item student-life relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="WhatsApp Image 2025-06-28 at 22.02.04_532c3dcd.jpg" data-caption="Outdoor Activity">
+                    <img src="./images/Image 2025-07-22 at 13.13.13_2e14531a.jpg" alt="Students outdoor" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Prefects Trip</p>
+                    </div>
+                </div>
+                <div class="gallery-item student-life relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="WhatsApp Image 2025-07-22 at 13.14.08_f9004185.jpg" data-caption="Group Photo">
+                    <img src="./images/IMG_0047.JPG" alt="Students smiling" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Modern Learning </p>
+                    </div>
+                </div>
+
+                <!-- Facilities Category -->
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0011.JPG" data-caption="School Kitchen Staff">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.13.51_c6bea1be.jpg" alt="School Kitchen/Dining area" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">School Kitchen Staff</p>
+                    </div>
+                </div>
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="WhatsApp Image 2025-07-22 at 13.13.49_9c5cce3a.jpg" data-caption="Spacious revision Environment">
+                    <img src="./images/WhatsApp Image 2025-07-22 at 13.14.06_bd26916b.jpg" alt="Library" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Modern Library</p>
+                    </div>
+                </div>
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_0010 (3).JPG" data-caption="School Grounds">
+                    <img src="./images/IMG_0013.JPG" alt="School grounds with students" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">School Grounds</p>
+                    </div>
+                </div>
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer" data-img="IMG_1302.JPG" data-caption="Crowning Miss Gatanga">
+                    <img src="./images/IMG_0193.JPG" alt="Maintenance work at school" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Cultural Day</p>
+                    </div>
+                </div>
+                 <!-- More Facilities Images -->
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer hidden-on-load" data-img="IMG_0034 (2).JPG" data-caption="School Dormitories">
+                    <img src="./images/IMG_0011 (2).JPG" alt="School Entrance" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Complex Block</p>
+                    </div>
+                </div>
+                 <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer hidden-on-load" data-img="IMG_0019.JPG" data-caption="Another View of School Grounds">
+                    <img src="./images/IMG_0042 (2).JPG" alt="Another school ground view" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Another View of School Grounds</p>
+                    </div>
+                </div>
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer hidden-on-load" data-img="IMG_0045 (2).JPG" data-caption="Modern Computer Lab">
+                    <img src="./images/IMG_0052.JPG" alt="Computer Lab" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Modern Computer Lab</p>
+                    </div>
+                </div>
+                <div class="gallery-item facilities relative group rounded-lg overflow-hidden shadow-md cursor-pointer hidden-on-load" data-img="IMG_0360.JPG" data-caption="Modelling">
+                    <img src="./images/IMG_0102.JPG" alt="Dance Crew" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <p class="text-white text-lg font-semibold">Talents Show</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <button id="load-more-gallery-btn" class="bg-blue-600 text-white hover:bg-blue-700 font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    Load More Photos
+                </button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container mx-auto px-2 sm:px-6 py-8 sm:py-16 shadow-2xl my-10 relative overflow-hidden" style="background-image: url('images/IMG_0156.JPG'); background-size: cover; background-position: center;">
+    <div class="absolute inset-0 bg-white opacity-70"></div>
+    <h2 class="text-4xl font-extrabold text-center text-blue-900 mb-12 tracking-wide relative z-10">Contact Us</h2>
+    <div class="space-y-4 text-gray-700 font-extrabold relative z-10 text-center max-w-xl mx-auto">
+        <p class="flex items-center justify-center"><i class="fas fa-map-marker-alt text-blue-600 text-xl mr-3"></i> Gatanga, Murang'a County, Kenya</p>
+        <p class="flex items-center justify-center"><i class="fas fa-phone-alt text-blue-600 font-extrabold text-xl mr-3"></i> <a href="tel:+254793790266" class="hover:text-blue-800 transition duration-300">+254 793790266</a></p>
+        <p class="flex items-center justify-center"><i class="fas fa-envelope text-blue-600 text-xl mr-3"></i> <a href="mailto:gatangagirlsschool@gmail.com" class="hover:text-blue-800 transition duration-300">gatangagirlsschool@gmail.com</a></p>
+        <p class="flex items-center justify-center"><i class="fas fa-clock text-blue-600 text-xl mr-3"></i> Office Hours: Mon-Fri, 8:00 AM - 5:00 PM</p>
+    </div>
+    <div class="mt-8 relative z-10">
+        <!-- Google Maps Embed -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.296583253966!2d36.94874424427661!3d-0.926598639769759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1828ca75d4b4e067%3A0xd4845d98bd01f9ef!2sGatanga%20Girls%20Secondary%20School!5e0!3m2!1sen!2ske!4v1634567890123!5m2!1sen!2ske"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</section>
+
+        <!-- Footer Section -->
+    <footer class="px-4 md:px-6 py-8 flex flex-col md:flex-row items-center justify-between space-y-6 md:space-y-0 relative bg-gradient-to-r from-[var(--primary-maroon)] via-[var(--primary-blue)] to-[var(--accent-gold)] text-white mt-16 rounded-t-2xl shadow-2xl overflow-hidden">
+        <!-- Background image overlay -->
+        <div class="absolute inset-0 z-0" style="background-image: url('images/IMG_0156.JPG'); background-size: cover; background-position: center; opacity: 0.18;"></div>
+        <div class="relative z-10 container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <!-- School Info -->
+            <div class="mb-8 md:mb-0 max-w-md">
+                <div class="flex items-center mb-4">
+                    <img src="images/logo.jpg" alt="St. Germaine Logo" class="rounded-full shadow-lg w-16 h-16 object-cover mr-4">
+                    <div>
+                        <h2 class="text-2xl font-bold mb-1">St. Germaine Gatanga Girls High School</h2>
+                        <p class="text-blue-100">P.O. Box 123, Gatanga, Kenya</p>
+                    </div>
+                </div>
+                <p class="text-blue-100"><i class="fas fa-phone-alt mr-2"></i> <a href="tel:+254793790266" class="hover:text-yellow-300 transition duration-300">+254 793790266</a></p>
+                <p class="text-blue-100"><i class="fas fa-envelope mr-2"></i> <a href="mailto:info@gatangagirls.ac.ke" class="hover:text-yellow-300 transition duration-300">info@gatangagirls.ac.ke</a></p>
+            </div>
+            <!-- Social & Newsletter -->
+            <div class="mb-8 md:mb-0 flex flex-col items-center">
+                <div class="flex space-x-6 mb-4">
+                    <a href="#" class="text-white hover:text-yellow-300 transition duration-300 text-2xl"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white hover:text-yellow-300 transition duration-300 text-2xl"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white hover:text-yellow-300 transition duration-300 text-2xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white hover:text-yellow-300 transition duration-300 text-2xl"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <!-- Newsletter Signup -->
+                <form class="flex flex-col sm:flex-row items-center w-full max-w-xs" id="footer-newsletter-form">
+                    <input type="email" placeholder="Your email" class="rounded-l-md px-4 py-2 w-full sm:w-auto text-gray-900 focus:outline-none" required>
+                    <button type="submit" class="bg-yellow-400 hover:bg-yellow-500 text-blue-900 font-bold px-4 py-2 rounded-r-md transition duration-300">Subscribe</button>
+                </form>
+                <div id="footer-newsletter-message" class="mt-2 text-sm"></div>
+            </div>
+            <!-- Quick Links -->
+            <div class="text-blue-100 text-sm text-center md:text-right space-y-2">
+                <div>
+                    <a href="#" class="hover:text-yellow-300 transition duration-300">Privacy Policy</a> |
+                    <a href="#" class="hover:text-yellow-300 transition duration-300">Terms of Use</a>
+                </div>
+                <div>
+                    &copy; <span id="footer-year"></span> St. Germaine Gatanga Girls High School. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
